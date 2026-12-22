@@ -377,7 +377,12 @@ h1, h2, h3, h4 {
   box-shadow: 0 24px 56px rgba(0,0,0,0.32);
   background: #1B241A;
 }
-.hero-photo-frame img {
+.hero-photo-frame picture {
+  display: block;
+  width: 100%;
+}
+.hero-photo-frame img,
+.hero-photo-frame picture img {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
@@ -443,6 +448,11 @@ h1, h2, h3, h4 {
   font-size: 17px;
   color: #E5ECE2;
   margin: 0 0 24px;
+}
+.inner-hero p a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
 }
 
 /* Three Pillars */
@@ -953,6 +963,30 @@ h1, h2, h3, h4 {
 .concept-credit {
   color: #FFF4CC;
   font-weight: 600;
+}
+
+.related-section {
+  padding: 48px 0;
+}
+.related-section .section-header {
+  margin-bottom: 18px;
+}
+.related-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+}
+.related-links a {
+  color: var(--pine-dark);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+.related-links a:hover {
+  color: var(--sage-deep);
 }
 
 /* Sticky Mobile Bar */
